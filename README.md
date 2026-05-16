@@ -1,0 +1,2 @@
+# luzchat
+plugin mc luzchat
