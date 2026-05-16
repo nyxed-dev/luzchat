@@ -1,0 +1,9 @@
+name: LuzChat
+version: 1.0
+main: pl.luzcraft.chat.LuzChat
+api-version: '1.21'
+commands:
+  luzchat:
+    description: Zarzadzanie czatem serwera.
+    permission: luzchat.admin
+    permission-message: "§cNie masz uprawnien do tej komendy!"

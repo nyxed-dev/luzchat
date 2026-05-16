@@ -1,0 +1,7 @@
+messages:
+  prefix: "&8[&bLuzChat&8] &7"
+  chat-cleared: "&aCzat zostal wyczyszczony przez administratora!"
+  chat-disabled: "&cCzat zostal wylaczony! Tylko administracja moze teraz pisac."
+  chat-enabled: "&aCzat zostal ponownie wlaczony!"
+  chat-is-muted: "&cPrzykro mi, ale czat jest aktualnie wylaczony!"
+  usage: "&cUzycie: /luzchat <wlacz|wylacz|clear>"
